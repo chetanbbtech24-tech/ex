@@ -1,3 +1,4 @@
-a=5
-b=34
-print(a+b)
+a=5;
+b=34;
+c=32;
+print(a+b+c);
